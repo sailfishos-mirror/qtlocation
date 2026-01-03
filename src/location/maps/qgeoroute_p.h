@@ -24,7 +24,6 @@
 
 #include <QSharedData>
 #include <QVariantMap>
-#include <QScopedPointer>
 
 QT_BEGIN_NAMESPACE
 

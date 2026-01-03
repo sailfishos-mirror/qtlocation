@@ -16,7 +16,6 @@
 //
 
 #include <QtLocation/private/qlocationglobal_p.h>
-#include <QtCore/QScopedPointer>
 
 #include <memory>
 

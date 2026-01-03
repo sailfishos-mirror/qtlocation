@@ -26,7 +26,6 @@
 #include <QtLocation/private/qlocationglobal_p.h>
 #include <QtLocation/private/qgeomap_p.h>
 #include <QtLocation/private/qdeclarativegeomapitemtransitionmanager_p.h>
-#include <QScopedPointer>
 #include <QtQuickShapes/private/qquickshape_p.h>
 
 #include <QtCore/qpointer.h>
